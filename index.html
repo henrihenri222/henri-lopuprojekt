@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e9">
+  <meta name="description" content="Maastikuarhitektuur, mis lähtub paigast ja inimestest.">
+  <title>Maastikubüroo — ruum, mis kasvab ajas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#algus" aria-label="Maastikubüroo avaleht"><span class="brand-mark" aria-hidden="true">m</span><span>Maastiku<br>büroo</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menüü <span aria-hidden="true">+</span></button>
+    <nav class="nav" id="nav" aria-label="Navigation">
+      <a href="#projektid">Projektid</a>
+      <a href="#teenused">Teenused</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="algus" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <p class="hero-index">Lahemaa · Eesti</p>
+      <div class="hero-content">
+        <h1 id="hero-title">Maastik,<br>mis jääb</h1>
+        <div class="hero-bottom">
+          <p>Kavandame tähenduslikke väliruume, mis kasvavad välja paigast, inimestest ja ajast.</p>
+          <a class="text-link" href="#projektid">Vaata projekte <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <p class="image-credit hero-credit">Foto: Diego Delso · <a href="https://delso.photo/" target="_blank" rel="noreferrer">delso.photo</a> · <a href="https://commons.wikimedia.org/wiki/File:Viru_Bog,_Parque_Nacional_Lahemaa,_Estonia,_2012-08-12,_DD_12.JPG" target="_blank" rel="noreferrer">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noreferrer">CC BY-SA 3.0</a></p>
+    </section>
+
+
+
+
+
+    <section class="section services" id="teenused">
+      <div class="services-heading">
+        <p class="section-kicker">02 / Teenused</p>
+        <h2>Ideest<br>teostuseni</h2>
+        <figure class="section-photo service-photo"><img src="images/jogialane-park.jpg" alt="J&otilde;e&auml;&auml;rne haljasala ja veetaimestik s&uuml;giseses pargis" loading="lazy"></figure>
+      </div>
+      <div class="service-list">
+        <article class="service"><span>01</span><div><h3>Maastikuarhitektuur</h3><p>Aiad, hoovid, pargid ja avalik ruum — läbimõeldud tervikust detailideni.</p></div></article>
+        <article class="service"><span>02</span><div><h3>Ruumiline planeerimine</h3><p>Paiga võimaluste ja piirangute analüüs ning arengusuundade kavandamine.</p></div></article>
+        <article class="service"><span>03</span><div><h3>Uuringud ja konsultatsioon</h3><p>Lähteandmed, maastikuanalüüs ja nõu, mis aitab teha kindlamaid otsuseid.</p></div></article>
+        <article class="service"><span>04</span><div><h3>Autorijärelevalve</h3><p>Toetame lahenduse head teostust ning aitame hoida algset ruumiideed.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projektid">
+      <div class="section-heading">
+        <div><p class="section-kicker">03 / Projektid</p><h2>Valik projekte</h2></div>
+        <p class="section-description">Valitud maastikuarhitektuuri projektid eri paigust Eestis.</p>
+      </div>
+      <figure class="section-photo projects-photo"><img src="images/haljastus-ulevalt.jpg" alt="&Uuml;levalt vaade haljastatud &otilde;uealale, teeradadele ja istutusaladele" loading="lazy"></figure>
+      <div class="project-list" id="homeProjectList"></div>
+    </section>
+
+    <section class="section contact" id="kontakt">
+      <div><p class="section-kicker">04 / Kontakt</p><h2>Räägime<br>paigast</h2></div>
+      <div class="contact-details">
+        <div><span>E-post</span><a href="mailto:tere@naidis.ee">tere@naidis.ee</a></div>
+        <div><span>Telefon</span><a href="tel:+37255555555">+372 5555 5555</a></div>
+        <div><span>Asukoht</span><p>Tallinn, Eesti<br>Kohtumised üle Eesti</p></div>
+        <div><span>Päringud</span><a href="mailto:tere@naidis.ee?subject=Maastikuarhitektuuri%20p%C3%A4ring">Kirjuta meile ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>© <span id="year"></span> Maastikubüroo</p><p>Kontaktandmed ja ettevõtte tutvustus vajavad täitmist</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
